@@ -1,6 +1,6 @@
 locals {
   number_a = 4
-  number_b = 7
+  number_b = 5
   product  = local.number_a * local.number_b
 }
 
